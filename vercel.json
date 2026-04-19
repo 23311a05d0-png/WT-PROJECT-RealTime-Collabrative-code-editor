@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/__compiler_proxy/:path*",
+      "destination": "https://api.paiza.io/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
